@@ -1,4 +1,9 @@
-# XGP Save Scavenger
+.---------------------------.
+|  _                      _ |
+| /_`_  _    _  _  _  _  /_/|
+|._//_ /_||//_'/ //_//_'/ \ |
+|                 _/        |
+'---------------------------'
 
 Xbox Game Pass (PC) / Windows Gaming Services (WGS) save blob inspection + in-place splicing toolkit for Windows.
 
