@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.python-version
+
+*.bak
+current_payload_*.bin
+*.tmp
+*.log
+
